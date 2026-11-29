@@ -29,7 +29,7 @@
 <main class="contenedor documento">
 
 <h1>Política de privacidad de TaxiCentral</h1>
-<p class="fecha">Última actualización: 26 de noviembre de 2026</p>
+<p class="fecha">Última actualización: 28 de noviembre de 2026</p>
 
 <p>TaxiCentral es un programa para Windows, desarrollado por Cheveryluis, que usan las centrales de taxis para despachar carreras. Esta política explica qué datos maneja el programa, dónde se guardan y qué sale de la computadora.</p>
 <p>Para la app de Android que envía las llamadas del celular a TaxiCentral, ver la <a href="movil/privacidad.html">política de privacidad de TaxiCentral Móvil</a>.</p>
@@ -37,12 +37,12 @@
 <h2>En resumen</h2>
 <ul class="resumen">
   <li>Los datos de la central (clientes, conductores, carreras y llamadas) se guardan solo en la computadora donde está instalado TaxiCentral. No se suben a internet y el desarrollador no tiene acceso a ellos.</li>
-  <li>Por internet viaja lo necesario para validar la licencia (la clave de licencia, un identificador de la computadora y la versión del programa) y, al usar el mapa de Despacho, la zona de la ciudad que se consulta y lo que se escribe en su buscador.</li>
+  <li>Por internet viaja lo necesario para validar la licencia (la clave de licencia, un identificador de la computadora y la versión del programa) y, al usar los mapas, que son de Google Maps, la zona de la ciudad que se mira y lo que se escribe en su buscador.</li>
   <li>No tiene publicidad, analíticas ni seguimiento, y no vende ni comparte datos.</li>
 </ul>
 
 <h2>Datos que se guardan en la computadora</h2>
-<p>TaxiCentral guarda sus datos en la carpeta <code>%LOCALAPPDATA%\TaxiCentral</code> de la cuenta de Windows donde se usa (las imágenes del mapa, aparte):</p>
+<p>TaxiCentral guarda sus datos en la carpeta <code>%LOCALAPPDATA%\TaxiCentral</code> de la cuenta de Windows donde se usa:</p>
 <ul>
   <li><strong>Clientes:</strong> nombre, teléfonos, dirección (con su sector), referencia, su ubicación en el mapa y fecha del último pedido.</li>
   <li><strong>Conductores:</strong> número de unidad, nombres y apellidos, cédula, celular, correo, placa, marca, modelo y año del vehículo, cooperativa, si es socio y la hora de su última salida.</li>
@@ -54,7 +54,7 @@
   <li><strong>Licencia:</strong> la clave de licencia, el nombre de la empresa, la fecha hasta la que está pagada y cuándo se validó por última vez.</li>
   <li><strong>Registro de errores:</strong> detalles técnicos de las fallas del programa, para poder diagnosticarlas.</li>
   <li><strong>Copias de seguridad:</strong> una copia de todo lo anterior por día, de los últimos 7 días.</li>
-  <li><strong>Mapa:</strong> la última zona que mostró el mapa y, en la carpeta <code>%LOCALAPPDATA%\QtLocation</code>, las imágenes de las calles ya descargadas, para verlas sin volver a pedirlas.</li>
+  <li><strong>Mapa:</strong> la última zona que mostró el mapa de Despacho. Las imágenes del mapa, las cookies y el historial de su navegador interno no se guardan en disco: se borran al cerrar el programa.</li>
 </ul>
 <p>Estos datos los escribe el personal de la central. La central (la empresa que usa TaxiCentral) es la responsable de ellos: decide qué registra y cuánto tiempo lo conserva.</p>
 
@@ -67,13 +67,13 @@
 
 <h2>Qué sale por internet</h2>
 <ul>
-  <li><strong>Validación de la licencia.</strong> Al abrir el programa y cada 10 minutos mientras está abierto, TaxiCentral envía al servidor de licencias del desarrollador la clave de licencia, el identificador que Windows asigna a la computadora y la versión del programa. El servidor responde con el nombre de la empresa, la fecha hasta la que está pagada y si la licencia está activa. También anota qué computadoras usan cada licencia y cuándo se validaron por última vez, para respetar el número de equipos de cada empresa.</li>
+  <li><strong>Validación de la licencia.</strong> Al abrir el programa y cada 10 minutos mientras está abierto, TaxiCentral envía al servidor de licencias del desarrollador la clave de licencia, el identificador que Windows asigna a la computadora y la versión del programa. El servidor responde con el nombre de la empresa, la fecha hasta la que está pagada, si la licencia está activa y la clave con la que el programa usa Google Maps (solo se guarda en la memoria mientras el programa está abierto). También anota qué computadoras usan cada licencia y cuándo se validaron por última vez, para respetar el número de equipos de cada empresa.</li>
   <li><strong>Cerrar sesión.</strong> Al cerrar sesión en TaxiCentral, se le pide al servidor que borre el registro de esa computadora.</li>
-  <li><strong>Comprobación de conexión.</strong> Para saber si hay internet, TaxiCentral abre una conexión con un servidor público de Google (8.8.8.8), sin enviarle datos.</li>
-  <li><strong>Mapa de Despacho.</strong> Para dibujar el mapa, TaxiCentral descarga las imágenes de las calles de los servidores de OpenStreetMap, que por eso conocen la zona de la ciudad que se consulta.</li>
-  <li><strong>Buscador del mapa.</strong> Lo que se escribe en el buscador del mapa (una calle, un cruce o un lugar) se envía, junto con la zona que muestra el mapa, a Photon (de komoot) y, si este no responde, a Nominatim (de OpenStreetMap), para encontrarlo. Solo se envía lo que se escribe ahí: TaxiCentral no busca por su cuenta las direcciones de los clientes ni de las carreras.</li>
-  <li><strong>Enlaces de Google Maps.</strong> Si se pega en el buscador un enlace corto de Google Maps, TaxiCentral se lo pide a Google para saber a qué punto lleva. El botón «Google Maps» abre el punto en el navegador de la computadora.</li>
-  <li>El servidor de licencias funciona en Supabase. Como cualquier servicio en internet, Supabase y los servidores del mapa pueden registrar la dirección IP de las conexiones en sus registros técnicos.</li>
+  <li><strong>Comprobación de conexión.</strong> Para saber si hay internet, TaxiCentral abre una conexión con dos servidores públicos, de Google (8.8.8.8) y de Cloudflare (1.1.1.1), sin enviarles datos.</li>
+  <li><strong>Mapas.</strong> Los mapas (Despacho, la ubicación de una carrera y el punto de la casa de un cliente) son de Google Maps. Para dibujarlos, TaxiCentral carga el mapa desde los servidores de Google, que por eso conocen la zona de la ciudad que se mira. Las marcas de las carreras y de los clientes (nombres, direcciones y unidades) las dibuja el programa en la computadora: TaxiCentral no se las envía a Google.</li>
+  <li><strong>Buscador del mapa.</strong> Lo que se escribe en el buscador del mapa (una calle, un cruce o un lugar) se envía a Google, junto con la zona que muestra el mapa, para sugerir lugares; al elegir uno, se le pide a Google dónde queda. Solo se envía lo que se escribe ahí: TaxiCentral no busca por su cuenta las direcciones de los clientes ni de las carreras.</li>
+  <li><strong>Enlaces de Google Maps.</strong> Si se pega en el buscador un enlace corto de Google Maps, TaxiCentral se lo pide a Google para saber a qué punto lleva. «Buscar en Google Maps» abre lo escrito en el navegador de la computadora; durante los 5 minutos siguientes, si se copia allí el enlace de un lugar, TaxiCentral lo toma del portapapeles para poner la marca. De lo copiado solo usa los enlaces de mapas, coordenadas y Plus Codes, y no lo guarda. El botón «Google Maps» abre el punto en el navegador.</li>
+  <li>El servidor de licencias funciona en Supabase. Como cualquier servicio en internet, Supabase y Google pueden registrar la dirección IP de las conexiones en sus registros técnicos. Google trata los datos de los mapas según su <a href="https://policies.google.com/privacy">política de privacidad</a>.</li>
   <li>Fuera de lo que se escribe en el buscador del mapa, ningún dato de clientes, conductores, carreras o llamadas se envía por internet.</li>
 </ul>
 
@@ -84,13 +84,13 @@
 <ul>
   <li>Los datos quedan en la carpeta de la cuenta de Windows. Recomendamos proteger esa cuenta con contraseña y que solo la use el personal de la central.</li>
   <li>La conexión con los celulares no usa cifrado adicional: los datos viajan solo dentro de la red Wi‑Fi local. Recomendamos una red Wi‑Fi protegida con contraseña (WPA2 o WPA3) a la que solo tenga acceso el personal de la central.</li>
-  <li>La comunicación con el servidor de licencias y con los del mapa va cifrada (HTTPS).</li>
+  <li>La comunicación con el servidor de licencias y con Google va cifrada (HTTPS).</li>
   <li>TaxiCentral guarda una copia diaria de los datos en la misma computadora. Contra la pérdida, el robo o la avería de la computadora, guardar una copia en otro lugar es responsabilidad de la central.</li>
 </ul>
 
 <h2>Cuánto tiempo se guardan y cómo borrarlos</h2>
 <ul>
-  <li><strong>En la computadora:</strong> los datos se guardan hasta que la central los borra desde el programa. Para borrar todo, cierra TaxiCentral y borra las carpetas <code>%LOCALAPPDATA%\TaxiCentral</code> y <code>%LOCALAPPDATA%\QtLocation</code>.</li>
+  <li><strong>En la computadora:</strong> los datos se guardan hasta que la central los borra desde el programa. Para borrar todo, cierra TaxiCentral y borra la carpeta <code>%LOCALAPPDATA%\TaxiCentral</code>.</li>
   <li><strong>En el servidor de licencias:</strong> los datos de la empresa se guardan mientras use TaxiCentral. El registro de cada computadora se borra al cerrar sesión, o cuando la empresa lo pida.</li>
   <li><strong>Si has llamado a una central de taxis</strong> y quieres que borre tu número o tus datos, pídeselo a esa central; también puedes escribirnos al correo de abajo.</li>
 </ul>
