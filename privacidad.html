@@ -29,7 +29,7 @@
 <main class="contenedor documento">
 
 <h1>Política de privacidad de TaxiCentral</h1>
-<p class="fecha">Última actualización: 28 de noviembre de 2026</p>
+<p class="fecha">Última actualización: 30 de noviembre de 2026</p>
 
 <p>TaxiCentral es un programa para Windows, desarrollado por Cheveryluis, que usan las centrales de taxis para despachar carreras. Esta política explica qué datos maneja el programa, dónde se guardan y qué sale de la computadora.</p>
 <p>Para la app de Android que envía las llamadas del celular a TaxiCentral, ver la <a href="movil/privacidad.html">política de privacidad de TaxiCentral Móvil</a>.</p>
@@ -37,7 +37,7 @@
 <h2>En resumen</h2>
 <ul class="resumen">
   <li>Los datos de la central (clientes, conductores, carreras y llamadas) se guardan solo en la computadora donde está instalado TaxiCentral. No se suben a internet y el desarrollador no tiene acceso a ellos.</li>
-  <li>Por internet viaja lo necesario para validar la licencia (la clave de licencia, un identificador de la computadora y la versión del programa) y, al usar los mapas, que son de Google Maps, la zona de la ciudad que se mira y lo que se escribe en su buscador.</li>
+  <li>Por internet viaja lo necesario para validar la licencia (la clave de licencia, un identificador de la computadora y la versión del programa), cuántos conductores tiene la central (solo el número, para cobrar la licencia) y, al usar los mapas, que son de Google Maps, la zona de la ciudad que se mira y lo que se escribe en su buscador.</li>
   <li>No tiene publicidad, analíticas ni seguimiento, y no vende ni comparte datos.</li>
 </ul>
 
@@ -68,13 +68,14 @@
 <h2>Qué sale por internet</h2>
 <ul>
   <li><strong>Validación de la licencia.</strong> Al abrir el programa y cada 10 minutos mientras está abierto, TaxiCentral envía al servidor de licencias del desarrollador la clave de licencia, el identificador que Windows asigna a la computadora y la versión del programa. El servidor responde con el nombre de la empresa, la fecha hasta la que está pagada, si la licencia está activa y la clave con la que el programa usa Google Maps (solo se guarda en la memoria mientras el programa está abierto). También anota qué computadoras usan cada licencia y cuándo se validaron por última vez, para respetar el número de equipos de cada empresa.</li>
+  <li><strong>Reporte de uso.</strong> Unos minutos después de abrir el programa y cada 6 horas mientras está abierto, TaxiCentral envía al mismo servidor la clave de licencia, el identificador de la computadora, la versión del programa y cuántos conductores tiene la central: los registrados y los que hicieron alguna carrera en los últimos 30 días. De los conductores solo viajan esos dos números, que sirven para cobrar la licencia; ningún nombre ni otro dato. Se guarda uno por computadora y por día.</li>
   <li><strong>Cerrar sesión.</strong> Al cerrar sesión en TaxiCentral, se le pide al servidor que borre el registro de esa computadora.</li>
   <li><strong>Comprobación de conexión.</strong> Para saber si hay internet, TaxiCentral abre una conexión con dos servidores públicos, de Google (8.8.8.8) y de Cloudflare (1.1.1.1), sin enviarles datos.</li>
   <li><strong>Mapas.</strong> Los mapas (Despacho, la ubicación de una carrera y el punto de la casa de un cliente) son de Google Maps. Para dibujarlos, TaxiCentral carga el mapa desde los servidores de Google, que por eso conocen la zona de la ciudad que se mira. Las marcas de las carreras y de los clientes (nombres, direcciones y unidades) las dibuja el programa en la computadora: TaxiCentral no se las envía a Google.</li>
   <li><strong>Buscador del mapa.</strong> Lo que se escribe en el buscador del mapa (una calle, un cruce o un lugar) se envía a Google, junto con la zona que muestra el mapa, para sugerir lugares; al elegir uno, se le pide a Google dónde queda. Solo se envía lo que se escribe ahí: TaxiCentral no busca por su cuenta las direcciones de los clientes ni de las carreras.</li>
   <li><strong>Enlaces de Google Maps.</strong> Si se pega en el buscador un enlace corto de Google Maps, TaxiCentral se lo pide a Google para saber a qué punto lleva. «Buscar en Google Maps» abre lo escrito en el navegador de la computadora; durante los 5 minutos siguientes, si se copia allí el enlace de un lugar, TaxiCentral lo toma del portapapeles para poner la marca. De lo copiado solo usa los enlaces de mapas, coordenadas y Plus Codes, y no lo guarda. El botón «Google Maps» abre el punto en el navegador.</li>
   <li>El servidor de licencias funciona en Supabase. Como cualquier servicio en internet, Supabase y Google pueden registrar la dirección IP de las conexiones en sus registros técnicos. Google trata los datos de los mapas según su <a href="https://policies.google.com/privacy">política de privacidad</a>.</li>
-  <li>Fuera de lo que se escribe en el buscador del mapa, ningún dato de clientes, conductores, carreras o llamadas se envía por internet.</li>
+  <li>Fuera de lo que se escribe en el buscador del mapa y de la cantidad de conductores, ningún dato de clientes, conductores, carreras o llamadas se envía por internet.</li>
 </ul>
 
 <h2>Red local</h2>
@@ -91,7 +92,7 @@
 <h2>Cuánto tiempo se guardan y cómo borrarlos</h2>
 <ul>
   <li><strong>En la computadora:</strong> los datos se guardan hasta que la central los borra desde el programa. Para borrar todo, cierra TaxiCentral y borra la carpeta <code>%LOCALAPPDATA%\TaxiCentral</code>.</li>
-  <li><strong>En el servidor de licencias:</strong> los datos de la empresa se guardan mientras use TaxiCentral. El registro de cada computadora se borra al cerrar sesión, o cuando la empresa lo pida.</li>
+  <li><strong>En el servidor de licencias:</strong> los datos de la empresa, incluido el historial diario de la cantidad de conductores, se guardan mientras use TaxiCentral. El registro de cada computadora se borra al cerrar sesión, o cuando la empresa lo pida.</li>
   <li><strong>Si has llamado a una central de taxis</strong> y quieres que borre tu número o tus datos, pídeselo a esa central; también puedes escribirnos al correo de abajo.</li>
 </ul>
 
