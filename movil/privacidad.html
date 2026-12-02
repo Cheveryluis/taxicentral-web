@@ -31,21 +31,21 @@
 <section id="es" lang="es">
 <a class="idioma" href="#en">Read in English</a>
 <h1>Política de privacidad de TaxiCentral Móvil</h1>
-<p class="fecha">Última actualización: 8 de octubre de 2026</p>
+<p class="fecha">Última actualización: 1 de diciembre de 2026</p>
 
 <p>TaxiCentral Móvil es una app para Android publicada en Google Play por Cheveryluis. Sirve para que una central de taxis vea en TaxiCentral, el programa instalado en su computadora, las llamadas que entran al celular de la central. Esta política explica qué datos usa la app, para qué y a dónde van.</p>
 
 <h2>En resumen</h2>
 <ul class="resumen">
-  <li>Los datos de las llamadas que entran se envían solo a la computadora de la central con la que se emparejó el celular, por la red Wi‑Fi local.</li>
-  <li>La app no envía nada por internet ni a servidores del desarrollador o de terceros: el desarrollador no recibe ningún dato.</li>
+  <li>Los datos de las llamadas que entran se envían solo a la computadora de la central con la que se emparejó el celular: por la misma red Wi‑Fi o, si el celular está en otra red, por internet.</li>
+  <li>Por internet pasan cifrados por el servidor del desarrollador, que solo los guarda hasta que la computadora los recibe y los borra en 15 minutos como máximo. No se envían a terceros.</li>
   <li>No tiene publicidad, analíticas ni seguimiento, y no vende ni comparte datos.</li>
 </ul>
 
 <h2>Datos que usa la app</h2>
 <p><strong>Llamadas que entran al celular.</strong> De cada llamada que entra: el número de quien llama (salvo que sea privado), cuándo suena, se contesta y se corta, cuánto dura la conversación y si fue una llamada normal o de WhatsApp. Las llamadas que se hacen desde el celular se ignoran.</p>
 <p><strong>Llamadas de WhatsApp (opcional).</strong> Solo si le das a la app el acceso a notificaciones. La app revisa únicamente las notificaciones de llamada de WhatsApp y WhatsApp Business, para obtener los mismos datos de arriba. Los mensajes, el contenido de los chats y las notificaciones de otras apps se ignoran: no se guardan ni salen del celular.</p>
-<p><strong>Datos para conectarse con la computadora.</strong> Un identificador aleatorio que crea la app (no es el IMEI ni otro identificador del equipo), el nombre con el que el celular aparece en TaxiCentral (por defecto, la marca y el modelo; se puede cambiar), y el código de emparejamiento y la clave de acceso que da la computadora al emparejar.</p>
+<p><strong>Datos para conectarse con la computadora.</strong> Un identificador aleatorio que crea la app (no es el IMEI ni otro identificador del equipo), el nombre con el que el celular aparece en TaxiCentral (por defecto, la marca y el modelo; se puede cambiar), el código de emparejamiento y la clave de acceso que da la computadora al emparejar, y la versión de la app.</p>
 <p><strong>Contactos.</strong> La app no lee, guarda ni envía tus contactos. Pide ese permiso solo porque, sin él, Android no le entrega a una app de identificador de llamadas el número de quien llama cuando es un contacto guardado.</p>
 
 <h2>Permisos y para qué se usan</h2>
@@ -55,26 +55,30 @@
   <li><strong>Contactos:</strong> recibir también el número de los contactos guardados (ver arriba). La app no los lee.</li>
   <li><strong>Acceso a notificaciones</strong> (opcional): las llamadas de WhatsApp (ver arriba).</li>
   <li><strong>Notificaciones:</strong> mostrar el aviso fijo de que la app está funcionando y avisar si falta configurar algo.</li>
-  <li><strong>Dispositivos cercanos</strong> (Android 17 y posteriores): encontrar la computadora en la red Wi‑Fi y conectarse con ella.</li>
+  <li><strong>Dispositivos cercanos</strong> (Android 17 y posteriores): encontrar la computadora en la misma red Wi‑Fi y conectarse con ella. Sin él, la app se conecta solo por internet.</li>
+  <li><strong>Internet:</strong> enviar las llamadas cuando el celular no está en la misma red Wi‑Fi que la computadora.</li>
   <li><strong>Funcionar en segundo plano e iniciarse al encender el celular:</strong> que no se pierda ninguna llamada.</li>
 </ul>
 
 <h2>Con quién se comparten los datos</h2>
-<p>Solo con la computadora de la central que tiene TaxiCentral y con la que se emparejó el celular, escribiendo en la app el código que muestra TaxiCentral. Los datos viajan directamente por la red Wi‑Fi local, sin pasar por internet.</p>
+<p>Solo con la computadora de la central que tiene TaxiCentral y con la que se emparejó el celular, escribiendo en la app el código que muestra TaxiCentral. Si el celular está en la misma red Wi‑Fi que la computadora, los datos viajan directamente por esa red, sin pasar por internet.</p>
+<p>Si no la encuentra en esa red, la app los envía por internet al servidor del desarrollador (en Supabase), que los entrega a esa computadora. El servidor guarda las llamadas solo hasta que la computadora las recibe: se borran a los 10 minutos, y ninguna queda más de 15. También guarda la lista de celulares emparejados de cada central (el identificador y el nombre de cada celular, una huella de su clave de acceso, el nombre de la computadora, la versión de la app y cuándo y por dónde se conectó por última vez), para respetar el número de celulares de cada central; cada celular sale de la lista cuando la central lo quita en TaxiCentral. Para frenar a quien prueba códigos de emparejamiento al azar, anota durante un día los intentos fallidos, con la dirección IP y el identificador del celular. Como cualquier servicio en internet, Supabase puede registrar la dirección IP de las conexiones en sus registros técnicos.</p>
 <p>En esa computadora, TaxiCentral muestra las llamadas y las guarda en el registro de la central. La central (la empresa que usa TaxiCentral) es la responsable de esos registros y decide cuánto tiempo conservarlos.</p>
 <p>Los datos no se venden, no se usan para publicidad y no se comparten con nadie más.</p>
 
 <h2>Seguridad</h2>
 <ul>
-  <li>La computadora solo acepta celulares emparejados con el código de 6 dígitos que muestra TaxiCentral. Después, cada conexión se identifica con la clave de acceso que dio al emparejar.</li>
+  <li>La computadora solo acepta celulares emparejados con el código de 8 cifras que muestra TaxiCentral, que vale 5 minutos y una sola vez. Después, cada conexión se identifica con la clave de acceso que dio al emparejar.</li>
   <li>En el celular, los datos quedan en el almacenamiento privado de la app, al que no pueden entrar otras apps, y no se incluyen en las copias de seguridad de Google.</li>
-  <li>La conexión con la computadora no usa cifrado adicional: los datos viajan solo dentro de la red Wi‑Fi local. Recomendamos una red Wi‑Fi protegida con contraseña (WPA2 o WPA3) a la que solo tenga acceso el personal de la central.</li>
+  <li>Por internet, la conexión con el servidor va cifrada (HTTPS).</li>
+  <li>Por la misma red Wi‑Fi, la conexión con la computadora no usa cifrado adicional: los datos viajan solo dentro de la red Wi‑Fi local. Recomendamos una red Wi‑Fi protegida con contraseña (WPA2 o WPA3) a la que solo tenga acceso el personal de la central.</li>
 </ul>
 
 <h2>Cuánto tiempo se guardan y cómo borrarlos</h2>
 <ul>
   <li><strong>En el celular:</strong> cada llamada se guarda solo hasta que la computadora confirma que la recibió, y entonces se borra. Si la computadora no está disponible, se guardan hasta 1000 eventos pendientes; pasado ese número se descartan los más antiguos. La lista de últimas llamadas de la pantalla está solo en memoria y se borra cuando Android cierra la app. Los datos para conectarse se guardan hasta que se desinstala la app o se borran sus datos.</li>
   <li><strong>Para borrar todo del celular:</strong> desinstala la app, o ve a Ajustes → Apps → TaxiCentral Móvil → Almacenamiento → Borrar datos.</li>
+  <li><strong>En el servidor:</strong> las llamadas, 15 minutos como máximo; los intentos fallidos de código, un día; cada celular, mientras siga emparejado.</li>
   <li><strong>En la computadora:</strong> los registros los administra la central. Si has llamado a una central de taxis y quieres que borre tu número, pídeselo a esa central; también puedes escribirnos al correo de abajo.</li>
 </ul>
 
@@ -93,21 +97,21 @@
 <section id="en" lang="en">
 <a class="idioma" href="#es">Leer en español</a>
 <h1>TaxiCentral Móvil Privacy Policy</h1>
-<p class="fecha">Last updated: October 8, 2026</p>
+<p class="fecha">Last updated: December 1, 2026</p>
 
 <p>TaxiCentral Móvil is an Android app published on Google Play by Cheveryluis. It lets a taxi dispatch center see, in TaxiCentral (the program installed on its computer), the calls that come in to the center's phone. This policy explains what data the app uses, why, and where it goes.</p>
 
 <h2>Summary</h2>
 <ul class="resumen">
-  <li>Data about incoming calls is sent only to the dispatch center's computer that the phone was paired with, over the local Wi‑Fi network.</li>
-  <li>The app sends nothing over the internet or to servers of the developer or third parties: the developer receives no data.</li>
+  <li>Data about incoming calls is sent only to the dispatch center's computer that the phone was paired with: over the same Wi‑Fi network or, if the phone is on another network, over the internet.</li>
+  <li>Over the internet it passes, encrypted, through the developer's server, which keeps it only until the computer receives it and deletes it within 15 minutes at most. It is not sent to third parties.</li>
   <li>No ads, analytics or tracking. Data is not sold or shared.</li>
 </ul>
 
 <h2>Data the app uses</h2>
 <p><strong>Incoming calls.</strong> For each incoming call: the caller's number (unless it is private), when it rings, is answered and ends, how long the conversation lasts, and whether it was a regular or a WhatsApp call. Outgoing calls are ignored.</p>
 <p><strong>WhatsApp calls (optional).</strong> Only if you give the app notification access. The app only looks at WhatsApp and WhatsApp Business call notifications, to get the same data as above. Messages, chat content and notifications from other apps are ignored: they are not stored and never leave the phone.</p>
-<p><strong>Data used to connect to the computer.</strong> A random identifier created by the app (not the IMEI or any other hardware identifier), the name the phone shows in TaxiCentral (by default, its brand and model; it can be changed), and the pairing code and access key the computer issues when pairing.</p>
+<p><strong>Data used to connect to the computer.</strong> A random identifier created by the app (not the IMEI or any other hardware identifier), the name the phone shows in TaxiCentral (by default, its brand and model; it can be changed), the pairing code and access key the computer issues when pairing, and the app version.</p>
 <p><strong>Contacts.</strong> The app does not read, store or send your contacts. It requests this permission only because, without it, Android does not give a caller ID app the caller's number when the caller is a saved contact.</p>
 
 <h2>Permissions and what they are used for</h2>
@@ -117,26 +121,30 @@
   <li><strong>Contacts:</strong> to also receive the number of saved contacts (see above). The app does not read them.</li>
   <li><strong>Notification access</strong> (optional): WhatsApp calls (see above).</li>
   <li><strong>Notifications:</strong> to show the ongoing notice that the app is running and to warn when something needs to be set up.</li>
-  <li><strong>Nearby devices</strong> (Android 17 and later): to find the computer on the Wi‑Fi network and connect to it.</li>
+  <li><strong>Nearby devices</strong> (Android 17 and later): to find the computer on the same Wi‑Fi network and connect to it. Without it, the app connects only over the internet.</li>
+  <li><strong>Internet:</strong> to send the calls when the phone is not on the same Wi‑Fi network as the computer.</li>
   <li><strong>Running in the background and starting when the phone turns on:</strong> so that no call is missed.</li>
 </ul>
 
 <h2>Who the data is shared with</h2>
-<p>Only with the dispatch center's computer that runs TaxiCentral and that the phone was paired with, by entering in the app the code shown by TaxiCentral. The data travels directly over the local Wi‑Fi network, without going through the internet.</p>
+<p>Only with the dispatch center's computer that runs TaxiCentral and that the phone was paired with, by entering in the app the code shown by TaxiCentral. If the phone is on the same Wi‑Fi network as the computer, the data travels directly over that network, without going through the internet.</p>
+<p>If it cannot find the computer on that network, the app sends the data over the internet to the developer's server (on Supabase), which delivers it to that computer. The server keeps the calls only until the computer receives them: they are deleted after 10 minutes, and none stays longer than 15. It also keeps the list of paired phones of each dispatch center (each phone's identifier and name, a fingerprint of its access key, the computer's name, the app version and when and how it last connected), to enforce the number of phones of each center; each phone leaves the list when the center removes it in TaxiCentral. To stop anyone trying pairing codes at random, it records failed attempts for one day, with the IP address and the phone's identifier. Like any internet service, Supabase may record the IP address of connections in its technical logs.</p>
 <p>On that computer, TaxiCentral shows the calls and saves them in the center's records. The dispatch center (the business using TaxiCentral) is responsible for those records and decides how long to keep them.</p>
 <p>The data is not sold, not used for advertising and not shared with anyone else.</p>
 
 <h2>Security</h2>
 <ul>
-  <li>The computer only accepts phones paired with the 6‑digit code shown by TaxiCentral. After that, each connection is identified with the access key issued when pairing.</li>
+  <li>The computer only accepts phones paired with the 8‑digit code shown by TaxiCentral, which is valid for 5 minutes and only once. After that, each connection is identified with the access key issued when pairing.</li>
   <li>On the phone, the data is kept in the app's private storage, which other apps cannot access, and is excluded from Google backups.</li>
-  <li>The connection to the computer has no additional encryption: the data only travels within the local Wi‑Fi network. We recommend a password‑protected Wi‑Fi network (WPA2 or WPA3) that only the center's staff can access.</li>
+  <li>Over the internet, the connection to the server is encrypted (HTTPS).</li>
+  <li>Over the same Wi‑Fi network, the connection to the computer has no additional encryption: the data only travels within the local Wi‑Fi network. We recommend a password‑protected Wi‑Fi network (WPA2 or WPA3) that only the center's staff can access.</li>
 </ul>
 
 <h2>How long the data is kept and how to delete it</h2>
 <ul>
   <li><strong>On the phone:</strong> each call is kept only until the computer confirms it received it, and is then deleted. If the computer is unavailable, up to 1000 pending events are kept; beyond that, the oldest are discarded. The list of recent calls on the screen is kept only in memory and is cleared when Android closes the app. The data used to connect is kept until the app is uninstalled or its data is cleared.</li>
   <li><strong>To delete everything from the phone:</strong> uninstall the app, or go to Settings → Apps → TaxiCentral Móvil → Storage → Clear data.</li>
+  <li><strong>On the server:</strong> calls, 15 minutes at most; failed code attempts, one day; each phone, while it stays paired.</li>
   <li><strong>On the computer:</strong> the records are managed by the dispatch center. If you called a taxi dispatch center and want it to delete your number, ask that center; you can also write to us at the email below.</li>
 </ul>
 
