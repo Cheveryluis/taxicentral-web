@@ -5,7 +5,9 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>TaxiCentral · Sistema de despacho para centrales de taxis</title>
 <meta name="description" content="TaxiCentral es el programa de despacho para centrales de taxis: recibe las llamadas de la centralita y del celular, muestra quién llama, elige la unidad que más espera y guarda cada carrera.">
-<meta name="theme-color" content="#161622">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0d0d10" media="(prefers-color-scheme: dark)">
 <link rel="icon" type="image/png" sizes="32x32" href="img/favicon-32.png">
 <link rel="icon" type="image/svg+xml" href="img/logo.svg">
 <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
@@ -55,8 +57,11 @@
           <img src="img/logo.svg" alt="">TaxiCentral
           <div class="botones"><span>&#8212;</span><span>&#9744;</span><span>&#10005;</span></div>
         </div>
-        <img src="img/capturas/despacho.webp" width="1920" height="1000" fetchpriority="high"
-             alt="Pantalla Despacho de TaxiCentral: arriba, las llamadas que entran con el número, el código y el nombre del cliente; abajo, las carreras en curso con la unidad asignada y el tiempo de espera; a la derecha, el mapa con cada carrera.">
+        <picture>
+          <source srcset="img/capturas/oscuro/despacho.webp" media="(prefers-color-scheme: dark)">
+          <img src="img/capturas/claro/despacho.webp" width="1920" height="1000" fetchpriority="high"
+               alt="Pantalla Despacho de TaxiCentral: arriba, las llamadas que entran con el número, el código y el nombre del cliente, y el formulario de una carrera nueva; abajo, las carreras en curso con la unidad asignada y el tiempo de espera; a la derecha, el mapa con cada carrera.">
+        </picture>
       </div>
     </div>
   </section>
@@ -92,7 +97,7 @@
     <div class="contenedor">
       <header>
         <h2>Todo el despacho en un solo programa</h2>
-        <p>Desde la llamada hasta las estadísticas del mes, sin cuadernos ni hojas sueltas.</p>
+        <p>Desde la llamada hasta las estadísticas del mes, sin cuadernos ni hojas sueltas. Con tema claro, oscuro o índigo, a elegir en cada computadora.</p>
       </header>
 
       <div class="pestanas" role="tablist" aria-label="Funciones de TaxiCentral">
@@ -115,11 +120,18 @@
             <li>Un cronómetro por carrera se pone en rojo si pasa el tiempo prometido.</li>
             <li>Mapa de la ciudad con buscador de calles: ubica cada carrera y copia su dirección con el enlace de Google Maps, lista para enviarla por WhatsApp.</li>
             <li>Reservas para más tarde, con un aviso 20 minutos antes de la hora.</li>
+            <li>Bases: la cola de unidades de cada parada, en el orden en que llegaron.</li>
             <li>Lista negra: avisa cuando llama un número que no paga o hace llamadas falsas.</li>
             <li>Cada carrera se finaliza, se cancela o se marca como desatendida, y queda en el historial.</li>
           </ul>
         </div>
-        <div class="ventana"><img src="img/capturas/despacho.webp" width="1920" height="1000" loading="lazy" alt="Pantalla Despacho con llamadas entrantes, carreras en curso, aviso de reserva y el mapa con las carreras."></div>
+        <div class="ventana">
+          <picture>
+            <source srcset="img/capturas/oscuro/despacho.webp" media="(prefers-color-scheme: dark)">
+            <img src="img/capturas/claro/despacho.webp" width="1920" height="1000" loading="lazy"
+                 alt="Pantalla Despacho con llamadas entrantes, carreras en curso, las pestañas de reservas y bases, aviso de reserva y el mapa con las carreras.">
+          </picture>
+        </div>
       </div>
 
       <div class="panel" role="tabpanel" id="panel-clientes" aria-labelledby="tab-clientes" hidden>
@@ -133,7 +145,13 @@
             <li>Descarga la lista a Excel.</li>
           </ul>
         </div>
-        <div class="ventana"><img src="img/capturas/clientes.webp" width="1920" height="1000" loading="lazy" alt="Pantalla Clientes con la lista de clientes, sus teléfonos, sector, dirección y referencia."></div>
+        <div class="ventana">
+          <picture>
+            <source srcset="img/capturas/oscuro/clientes.webp" media="(prefers-color-scheme: dark)">
+            <img src="img/capturas/claro/clientes.webp" width="1920" height="1000" loading="lazy"
+                 alt="Pantalla Clientes con los totales de clientes activos e inactivos y la lista con sus teléfonos, dirección, referencia y último pedido.">
+          </picture>
+        </div>
       </div>
 
       <div class="panel" role="tabpanel" id="panel-conductores" aria-labelledby="tab-conductores" hidden>
@@ -147,7 +165,13 @@
             <li>Descarga la lista a Excel.</li>
           </ul>
         </div>
-        <div class="ventana"><img src="img/capturas/conductores.webp" width="1920" height="1000" loading="lazy" alt="Pantalla Conductores con unidad, nombres, cédula, celular, placa, marca, modelo y año."></div>
+        <div class="ventana">
+          <picture>
+            <source srcset="img/capturas/oscuro/conductores.webp" media="(prefers-color-scheme: dark)">
+            <img src="img/capturas/claro/conductores.webp" width="1920" height="1000" loading="lazy"
+                 alt="Pantalla Conductores con los totales de socios y no socios y la lista con unidad, nombres, cédula, celular, placa, marca, modelo y año.">
+          </picture>
+        </div>
       </div>
 
       <div class="panel" role="tabpanel" id="panel-historial" aria-labelledby="tab-historial" hidden>
@@ -160,7 +184,13 @@
             <li>Descarga la lista a Excel.</li>
           </ul>
         </div>
-        <div class="ventana"><img src="img/capturas/historial.webp" width="1920" height="1000" loading="lazy" alt="Pantalla Historial con las carreras de un día: hora, cliente, dirección, unidad y tiempo."></div>
+        <div class="ventana">
+          <picture>
+            <source srcset="img/capturas/oscuro/historial.webp" media="(prefers-color-scheme: dark)">
+            <img src="img/capturas/claro/historial.webp" width="1920" height="1000" loading="lazy"
+                 alt="Pantalla Historial con las carreras de un día: hora, cliente, dirección, unidad, tiempo y estado.">
+          </picture>
+        </div>
       </div>
 
       <div class="panel" role="tabpanel" id="panel-estadisticas" aria-labelledby="tab-estadisticas" hidden>
@@ -175,7 +205,13 @@
             <li>Descarga a Excel, con sus gráficos, o a PDF.</li>
           </ul>
         </div>
-        <div class="ventana"><img src="img/capturas/estadisticas.webp" width="1920" height="1000" loading="lazy" alt="Pantalla Estadísticas con totales, gráfico de carreras por hora del día y tendencia diaria."></div>
+        <div class="ventana">
+          <picture>
+            <source srcset="img/capturas/oscuro/estadisticas.webp" media="(prefers-color-scheme: dark)">
+            <img src="img/capturas/claro/estadisticas.webp" width="1920" height="1000" loading="lazy"
+                 alt="Pantalla Estadísticas con totales, gráfico de carreras por hora del día, tendencia diaria y carreras de cada unidad.">
+          </picture>
+        </div>
       </div>
 
       <div class="panel" role="tabpanel" id="panel-celulares" aria-labelledby="tab-celulares" hidden>
@@ -188,7 +224,13 @@
             <li>Distingue las llamadas normales de las de WhatsApp.</li>
           </ul>
         </div>
-        <div class="ventana"><img src="img/capturas/celulares.webp" width="1920" height="1000" loading="lazy" alt="Pantalla Celulares con el código para emparejar, el celular conectado y las llamadas recibidas."></div>
+        <div class="ventana">
+          <picture>
+            <source srcset="img/capturas/oscuro/celulares.webp" media="(prefers-color-scheme: dark)">
+            <img src="img/capturas/claro/celulares.webp" width="1920" height="1000" loading="lazy"
+                 alt="Pantalla Celulares con el botón para emparejar un celular, los celulares emparejados y las llamadas recibidas.">
+          </picture>
+        </div>
       </div>
     </div>
   </section>
